@@ -54,13 +54,6 @@ Note: I gave my IAM user AdministratorAccess because this is a personal learning
 - Reading alarm details carefully, instead of assuming a setting is right because it saved.
 - Working out what is wrong by testing one thing at a time.
 
-## What I would do next
-
-- Rebuild the whole thing with **Terraform**, so it can be recreated from code instead of clicking in the console.
-- Add a **GitHub Actions** pipeline that deploys changes to the site automatically.
-- Add a custom error page and the managed security headers policy in CloudFront.
-- Replace AdministratorAccess with a narrower IAM policy.
-
 ## Cost
 
-Built on a new AWS account's free credits, with a budget alert set up first. [Delete this line if it isn't true for your account.]
+Built on a new AWS account's free credits, with a budget alert set up first. 
